@@ -1,4 +1,4 @@
-Hello guys i'm OMDE, also EnGamer :D
+Hello guys i'm EnGamer, also OMDE!
 
 <!---
 OMDE-USER/OMDE-USER is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
